@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-01",
+    "month": "2026-11",
+    "file": "2026-11/2026-11-01.md",
+    "title": "Game and videos",
+    "excerpt": "Worked on an Android game and set up video projects.",
+    "tags": [
+      "games",
+      "video"
+    ]
+  },
+  {
     "date": "2026-10-31",
     "month": "2026-10",
     "file": "2026-10/2026-10-31.md",
