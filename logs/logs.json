@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-11-12",
+    "month": "2026-11",
+    "file": "2026-11/2026-11-12.md",
+    "title": "Game development",
+    "excerpt": "Worked on a new game and a book.",
+    "tags": [
+      "games",
+      "book"
+    ]
+  },
+  {
     "date": "2026-11-11",
     "month": "2026-11",
     "file": "2026-11/2026-11-11.md",
