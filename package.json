@@ -26,6 +26,9 @@
   "engines": {
     "node": ">=18"
   },
+  "bin": {
+    "dlog": "scripts/dlog.js"
+  },
   "scripts": {
     "new": "node scripts/new.js",
     "build": "node scripts/build.js",

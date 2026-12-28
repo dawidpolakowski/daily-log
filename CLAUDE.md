@@ -13,6 +13,8 @@ bundler, or runtime npm dependency — the tooling is plain Node (ESM, `"type":
 
 ```bash
 npm run new -- "Title"   # scaffold logs/YYYY-MM/YYYY-MM-DD.md (today) + rebuild index
+dlog "Text" tag,tag      # write/extend today, rebuild, COMMIT + PUSH to main (scripts/dlog.js; needs npm link)
+dlog                     # same, but suggests a sentence and asks first (--remind: silent if today is logged)
 npm run build            # rebuild logs/logs.json from the Markdown files
 npm run serve            # static dev server at http://localhost:3000 (PORT env overrides)
 npm run reset            # DESTRUCTIVE: wipe logs/ + reseed a welcome entry (for forkers; never run in this repo)

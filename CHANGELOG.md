@@ -8,6 +8,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- `dlog` command: writes or extends today's log, rebuilds the index, commits and
+  pushes. Without text it suggests a sentence from the day's activity.
+- `/dlog` skill for Claude Code: describe your day in any language and it writes
+  and publishes the log.
 - `npm run reset` — clears the demo/personal logs so a fork or template copy
   starts from a clean slate (seeds a welcome entry, or `--empty` for none).
 - A "Make It Your Own" guide in the README walking new users from template/fork

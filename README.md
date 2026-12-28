@@ -115,12 +115,45 @@ That's it — your logs now live in your repo, completely independent of this on
 | Command                         | What it does                                        |
 | ------------------------------- | --------------------------------------------------- |
 | `npm run new -- "Title"`        | Create today's log (title optional) and rebuild     |
+| `dlog "Text" tag,tag`           | Write or extend today's log, commit and push        |
+| `dlog`                          | Same, but suggests a sentence from today's activity |
 | `npm run build`                 | Regenerate `logs/logs.json` from the Markdown files |
 | `npm run serve`                 | Serve the site locally on port 3000                 |
 | `npm run reset`                 | Clear all logs for a fresh start (`-- --empty` / `-- --yes`) |
 
 After editing a log's title, content, or tags, run `npm run build` to refresh
 the index. (CI also verifies this on every push.)
+
+### One-line daily logging with `dlog`
+
+Run `npm link` once in the repository, then use `dlog` from any folder:
+
+```bash
+dlog "Worked on a website" website   # write, commit and push in one go
+dlog                                 # get a suggested sentence, then confirm it
+```
+
+Each run commits to `main` and pushes, so the entry goes public straight away.
+A second run on the same day adds another bullet.
+
+- **Suggestions** come from today's commits and changed files. `dlog` looks in
+  the folder two levels above this repository, or in `DLOG_ROOT` if you set it,
+  for projects grouped in `apps/`, `mobile/`, `games/`, `video/`, `www/`,
+  `book/` and `music/`. Edit `KINDS` in `scripts/dlog.js` to match your
+  folders. Only the kind of work is mentioned, never project names.
+- **Daily reminder:** schedule `node scripts/dlog.js --remind` in a terminal
+  window. It stays silent if today already has a log. On Windows (PowerShell,
+  from the repository folder):
+
+  ```powershell
+  $action = New-ScheduledTaskAction -Execute (Get-Command node).Source -Argument 'scripts\dlog.js --remind' -WorkingDirectory $PWD.Path
+  Register-ScheduledTask -TaskName 'Daily log reminder' -Action $action -Trigger (New-ScheduledTaskTrigger -Daily -At '20:30')
+  ```
+
+- **With AI:** in [Claude Code](https://claude.com/claude-code), type
+  `/dlog` and describe your day in any language. The skill lives in
+  `.claude/skills/dlog`; copy it to `~/.claude/skills` to use it in every
+  project.
 
 ## Project Structure
 
