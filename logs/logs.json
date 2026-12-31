@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "file": "2026-12/2026-12-31.md",
+    "title": "Games and video",
+    "excerpt": "Worked on the new game Cavy Tales, which is now in internal testing, and on YouTube videos.",
+    "tags": [
+      "games",
+      "video"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "month": "2026-12",
     "file": "2026-12/2026-12-30.md",
